@@ -36,3 +36,4 @@ patterns/go/dofcore
 patterns/rust/target
 
 .agents/
+.andy-ide/
